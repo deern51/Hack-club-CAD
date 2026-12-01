@@ -6,9 +6,9 @@ week 2 of hack club!
 
 Made a robot claw for FTC robotics into the deep competition. On linear slides and uses servos to allow for large degrees of rotational freedom.
 
-I had a lot of fun building this project on onshape. I have attached the step file for my final assembly of the project and plan to iterate on it at some point. Im not quite sure what to do for the assembly of the project, but I'll see what I can do. 
-For this week I started with some research for inspiration like looking into different claws and challenges. I settled on the FTC competition and started by using linear slides for horizontal extension and built some custom plates to allow for more freedom. I ended by adding a servo to allow the claw gears to open and close.
-The file looks better in onshape because it has animations and stuff.
+I had a lot of fun designing and building this project in Onshape. I attached the STEP file of my final assembly and definitely plan on coming back to it and making some more improvements later on. I'm still not totally sure how I'm going to physically put everything together, but I'll figure it out as I go.
+
+This week, I started by looking into different claw designs and challenges to get some inspiration. I eventually settled on using the FTC competition as a reference. I added linear slides for horizontal extension, made some custom plates for more flexibility, and finished by adding a servo to control the claw gears and make them open and close. The Onshape file looks way better because it has animations and stuff!
 
 <img width="327" height="262" alt="image" src="https://github.com/user-attachments/assets/77d04848-d5a3-4f4b-8bf7-c7f4c4fd702f" />
 
